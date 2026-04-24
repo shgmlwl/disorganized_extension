@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>정리되지 않는 스크린</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/pretendard/dist/web/static/pretendard.css"
+      crossorigin
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --panel: #ffffff;
+        --line: #e5e7eb;
+        --text: #111111;
+        --muted: #5f6368;
+        --subtle: #8b9097;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR",
+          sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      body {
+        min-height: 100vh;
+      }
+
+      .download-screen {
+        display: block;
+        min-height: 100vh;
+        padding: 56px 24px 80px;
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .download-screen::before {
+        content: none;
+      }
+
+      .panel {
+        width: min(760px, 100%);
+        margin: 0 auto;
+        padding: 0;
+        border: 0;
+        background: var(--panel);
+        box-shadow: none;
+      }
+
+      .panel > h1 {
+        font-size: 20pt;
+        line-height: 1.2;
+      }
+
+      .eyebrow {
+        margin: 0 0 18px;
+        font-size: 0.82rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--subtle);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.3rem, 6vw, 3.7rem);
+        line-height: 1.04;
+        letter-spacing: -0.03em;
+        font-weight: 700;
+      }
+
+      .description {
+        margin: 24px 0 0;
+        max-width: 44rem;
+        font-size: 1rem;
+        line-height: 1.85;
+        color: var(--muted);
+      }
+
+      .description strong {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px;
+        margin-top: 52px;
+        padding-top: 28px;
+        border-top: 1px solid var(--line);
+      }
+
+      .card {
+        padding: 0;
+        border: 0;
+        background: transparent;
+      }
+
+      .card h2 {
+        margin: 0 0 14px;
+        font-size: 0.95rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--text);
+      }
+
+      .card ol {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--muted);
+        line-height: 1.95;
+        font-size: 0.98rem;
+      }
+
+      .card li + li {
+        margin-top: 2px;
+      }
+
+      .note {
+        display: inline-flex;
+        margin-top: 40px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--subtle);
+        font-size: 0.92rem;
+        letter-spacing: 0.01em;
+      }
+
+      .link {
+        color: var(--text);
+      }
+
+      @media (max-width: 760px) {
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+
+        .download-screen {
+          padding: 32px 20px 56px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="download-screen">
+      <section class="panel">
+        <h1>정리되지 않는 스크린</h1>
+
+        <p class="description">
+          <strong>NASA 외계행성 페이지</strong>
+          (<span class="link">https://science.nasa.gov/exoplanets/</span>)를
+          외계인의 인식 체계로 재해석하는 Chrome 확장 프로그램
+        </p>
+
+        <section class="grid" aria-label="설명">
+          <article class="card">
+            <h2>실행</h2>
+            <ol>
+              <li><code>chrome://extensions</code></li>
+              <li>개발자 모드 ON</li>
+              <li>압축해제된 확장 프로그램 로드</li>
+              <li><code>https://science.nasa.gov/exoplanets/</code> 접속</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <h2>과정</h2>
+            <ol>
+              <li>데이터와 언어가 점진적으로 왜곡됨</li>
+              <li>수치 정보가 시각적 패턴으로 변환됨</li>
+              <li>인간 이미지가 개입하며 부분 복구 시도</li>
+              <li>혼란과 복구가 반복되며 시스템이 순환됨</li>
+            </ol>
+          </article>
+        </section>
+
+        <a class="note" href="./Extension%202.zip" download="extension2.zip">
+          이곳을 클릭하면 ZIP 파일이 다운로드됩니다.
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
